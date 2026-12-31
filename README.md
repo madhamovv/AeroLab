@@ -18,8 +18,8 @@ Serve this directory using a local web server. For example, run `python3 -m http
 ## Files
 
 - `index.html` — interface and page structure
-- `assets/css/styles.css` — responsive styles
-- `assets/js/app.js` — simulation, rendering and engineering calculators
+- `styles.css` — responsive styles
+- `app.js` — simulation, rendering and engineering calculators
 - `LICENSE` — MIT license
 
 ## Engineering limitations
